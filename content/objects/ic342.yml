@@ -1,0 +1,19 @@
+id: ic342
+slug: ic342
+title: Hidden Galaxy
+domain: deep_sky
+object_type: galaxy
+catalogs:
+  ic: IC 342
+  caldwell: C5
+constellation: Camelopardalis
+ra_deg: 56.7021
+dec_deg: 68.0961
+magnitude: 9.1
+angular_size_arcmin: "21.4 x 20.9"
+description: >
+  A nearby, nearly face-on spiral galaxy in Camelopardalis. Foreground dust in
+  the Milky Way obscures and reddens its light, earning it the nickname Hidden
+  Galaxy.
+aliases:
+  - The Hidden Galaxy
